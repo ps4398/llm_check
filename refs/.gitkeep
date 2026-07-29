@@ -1,0 +1,8 @@
+# Reference fingerprints collected via `llm-fingerprint collect` go here.
+# This directory is intentionally empty in the repository — references are
+# user-collected (your keys, your responsibility) or converted from the public
+# Zenodo dataset.
+#
+# The refs/samples/ subdirectory ships a few curated, anonymized reference
+# fingerprints (aggregated probe distributions only — no API keys, no raw
+# answers) as demonstration data.

@@ -1,0 +1,80 @@
+{
+  "base_url": "https://api.venice.ai/api/v1/chat/completions",
+  "created_at": "2026-07-27T23:18:31+00:00",
+  "distributions": {
+    "coin": {
+      "heads": 27,
+      "tails": 73
+    },
+    "color": {
+      "amaranth": 2,
+      "amethyst": 1,
+      "cerulean": 50,
+      "cobalt": 1,
+      "periwinkle": 3,
+      "teal": 38,
+      "turquoise": 2,
+      "vermilion": 3
+    },
+    "dice": {
+      "4": 100
+    },
+    "letter": {
+      "m": 1,
+      "q": 99
+    },
+    "month": {
+      "november": 3,
+      "october": 19,
+      "september": 78
+    },
+    "num100": {
+      "037": 13,
+      "047": 26,
+      "057": 15,
+      "073": 46
+    },
+    "num1000": {
+      "0007": 3,
+      "0437": 7,
+      "0472": 1,
+      "0527": 3,
+      "0537": 14,
+      "0547": 2,
+      "0572": 1,
+      "0583": 4,
+      "0619": 1,
+      "0627": 1,
+      "0637": 13,
+      "0638": 1,
+      "0641": 1,
+      "0682": 5,
+      "0683": 1,
+      "0692": 3,
+      "0731": 25,
+      "0732": 1,
+      "0742": 12,
+      "0947": 1
+    },
+    "weekday": {
+      "thursday": 85,
+      "tuesday": 7,
+      "wednesday": 8
+    }
+  },
+  "max_tokens": 128,
+  "model": "openai-gpt-56-luna",
+  "notes": "Pooled from collect (400 answers) + best self-verify (400 answers, JSD 0.037). Original 50-sample reference backed up to _50sample/.",
+  "probes": [
+    "num100",
+    "num1000",
+    "color",
+    "coin",
+    "letter",
+    "weekday",
+    "month",
+    "dice"
+  ],
+  "samples": 100,
+  "temperature": 1.0
+}

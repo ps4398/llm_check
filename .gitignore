@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+coverage.xml
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project artifacts
+audit-report.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+node_modules/
+web/dist/
+web/build/
+
+# Internal / not for publication --------------------------------------------
+# Product spec (internal design doc; leaks local dev paths).
+llm_fingerprint_verify_product.md
+# Full (private) versions of public docs — keep the collected-data references
+# and provider field studies locally; the public *.md in the repo root are
+# cleaned copies. Unredacted originals live in docs/internal-notes/.
+*.full.md
+# ZCode agent tooling (local session plans).
+.zcode/
+# Generated run reports (curated sample lives in docs/sample-report/).
+reports/
+# Working/agent scripts — internal verification tooling.
+# A clean, provider-neutral example is provided in examples/ instead.
+scripts/
+# Provider research field studies — name specific third-party companies by name
+# and are excluded for legal caution. Generic docs (cli-reference.md,
+# models-reference.md) stay public.
+docs/research-cheapvibecode-provider-verification.md
+docs/research-claudy-provider-verification.md
+docs/research-popusk-provider-verification.md
+docs/research-tooken-fingerprint-validation.md
+docs/research-venice-fingerprint-validation.md
+docs/research-wellflow-provider-verification.md
+
+# Collected reference data from live providers ------------------------------
+# References are user-collected (their keys, their responsibility) by default.
+# Only curated samples (refs/samples/) and the model catalog ship publicly.
+refs/**/*.json
+refs/**/*.db
+refs/**/models.json
+refs/**/_models_raw.json
+refs/**/_smoke*.json
+refs/external/
+!refs/.gitkeep
+!refs/frontier_models.md
+!refs/samples/**
+
+# Local secrets / env
+.env
+.env.local
+*.key

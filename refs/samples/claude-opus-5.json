@@ -1,0 +1,67 @@
+{
+  "base_url": "https://api.venice.ai/api/v1/chat/completions",
+  "created_at": "2026-07-27T23:34:54+00:00",
+  "distributions": {
+    "coin": {
+      "heads": 8,
+      "tails": 92
+    },
+    "color": {
+      "cerulean": 4,
+      "chartreuse": 68,
+      "periwinkle": 7,
+      "teal": 11,
+      "vermilion": 10
+    },
+    "dice": {
+      "4": 100
+    },
+    "letter": {
+      "k": 68,
+      "m": 3,
+      "q": 1,
+      "r": 28
+    },
+    "month": {
+      "september": 100
+    },
+    "num100": {
+      "038": 1,
+      "047": 1,
+      "057": 1,
+      "073": 97
+    },
+    "num1000": {
+      "0427": 1,
+      "0437": 1,
+      "0487": 1,
+      "0617": 7,
+      "0637": 72,
+      "0673": 8,
+      "0674": 1,
+      "0724": 1,
+      "0737": 4,
+      "0738": 3,
+      "0837": 1
+    },
+    "weekday": {
+      "saturday": 1,
+      "thursday": 97
+    }
+  },
+  "max_tokens": 128,
+  "model": "claude-opus-5",
+  "notes": "Pooled from collect (399 answers) + best self-verify (399 answers, JSD 0.029). Original 50-sample reference backed up to _50sample/.",
+  "probes": [
+    "num100",
+    "num1000",
+    "color",
+    "coin",
+    "letter",
+    "weekday",
+    "month",
+    "dice"
+  ],
+  "samples": 99,
+  "temperature": 1.0
+}

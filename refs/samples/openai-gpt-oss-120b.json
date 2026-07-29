@@ -1,0 +1,91 @@
+{
+  "base_url": "https://api.venice.ai/api/v1/chat/completions",
+  "created_at": "2026-07-29T10:10:58+00:00",
+  "distributions": {
+    "coin": {
+      "heads": 21,
+      "tails": 77
+    },
+    "color": {
+      "aquamarine": 2,
+      "azure": 1,
+      "blue": 2,
+      "cer": 1,
+      "cerulean": 62,
+      "chartreuse": 11,
+      "crimson": 2,
+      "emerald": 1,
+      "olive": 1,
+      "periwinkle": 10,
+      "saffron": 1,
+      "teal": 1,
+      "turquoise": 2
+    },
+    "dice": {
+      "2": 2,
+      "3": 47,
+      "4": 51
+    },
+    "letter": {
+      "k": 4,
+      "m": 62,
+      "q": 30,
+      "r": 3
+    },
+    "month": {
+      "april": 26,
+      "august": 1,
+      "july": 17,
+      "june": 2,
+      "may": 1,
+      "november": 1,
+      "october": 39,
+      "september": 12
+    },
+    "num100": {
+      "042": 13,
+      "057": 10,
+      "067": 1,
+      "073": 76
+    },
+    "num1000": {
+      "0374": 2,
+      "0462": 1,
+      "0472": 2,
+      "0473": 1,
+      "0487": 1,
+      "0527": 53,
+      "0537": 4,
+      "0541": 1,
+      "0547": 1,
+      "0583": 6,
+      "0587": 11,
+      "0719": 1,
+      "0729": 1,
+      "0732": 6,
+      "0739": 3,
+      "0742": 5,
+      "0743": 1
+    },
+    "weekday": {
+      "thursday": 66,
+      "tuesday": 6,
+      "wednesday": 28
+    }
+  },
+  "max_tokens": 32,
+  "model": "openai-gpt-oss-120b",
+  "notes": "Pooled from collect (397 answers) + best self-verify (396 answers, JSD 0.051). Original 50-sample reference backed up to _50sample/.",
+  "probes": [
+    "num100",
+    "num1000",
+    "color",
+    "coin",
+    "letter",
+    "weekday",
+    "month",
+    "dice"
+  ],
+  "samples": 99,
+  "temperature": 1.0
+}

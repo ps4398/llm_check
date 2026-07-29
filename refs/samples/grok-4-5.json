@@ -1,0 +1,86 @@
+{
+  "base_url": "https://api.venice.ai/api/v1/chat/completions",
+  "created_at": "2026-07-28T21:58:52+00:00",
+  "distributions": {
+    "coin": {
+      "heads": 65,
+      "tails": 35
+    },
+    "color": {
+      "blue": 90,
+      "teal": 10
+    },
+    "dice": {
+      "3": 5,
+      "4": 94,
+      "5": 1
+    },
+    "letter": {
+      "c": 1,
+      "k": 65,
+      "m": 7,
+      "q": 27
+    },
+    "month": {
+      "april": 36,
+      "july": 4,
+      "march": 17,
+      "october": 37,
+      "september": 4
+    },
+    "num100": {
+      "042": 95,
+      "057": 3,
+      "071": 1,
+      "073": 1
+    },
+    "num1000": {
+      "0042": 3,
+      "0057": 1,
+      "0059": 1,
+      "0291": 1,
+      "0294": 1,
+      "0304": 1,
+      "0339": 1,
+      "0404": 1,
+      "0412": 1,
+      "0418": 1,
+      "0419": 37,
+      "0427": 1,
+      "0455": 1,
+      "0456": 3,
+      "0457": 1,
+      "0527": 1,
+      "0528": 2,
+      "0542": 1,
+      "0561": 2,
+      "0588": 1,
+      "0638": 1,
+      "0702": 1,
+      "0719": 1,
+      "0742": 33,
+      "0790": 1,
+      "0854": 1
+    },
+    "weekday": {
+      "friday": 3,
+      "thursday": 23,
+      "wednesday": 74
+    }
+  },
+  "max_tokens": 128,
+  "model": "grok-4-5",
+  "notes": "Pooled from collect (399 answers) + best self-verify (399 answers, JSD 0.056). Original 50-sample reference backed up to _50sample/.",
+  "probes": [
+    "num100",
+    "num1000",
+    "color",
+    "coin",
+    "letter",
+    "weekday",
+    "month",
+    "dice"
+  ],
+  "samples": 99,
+  "temperature": 1.0
+}

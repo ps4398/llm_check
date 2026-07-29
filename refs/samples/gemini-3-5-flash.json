@@ -1,0 +1,103 @@
+{
+  "base_url": "https://api.venice.ai/api/v1/chat/completions",
+  "created_at": "2026-07-28T01:04:58+00:00",
+  "distributions": {
+    "coin": {
+      "heads": 48,
+      "tails": 50
+    },
+    "color": {
+      "actually": 1,
+      "cer": 2,
+      "cerule": 1,
+      "cerulean": 8,
+      "crimson": 3,
+      "indigo": 16,
+      "no": 1,
+      "tur": 6,
+      "turquoise": 60
+    },
+    "dice": {
+      "4": 97
+    },
+    "letter": {
+      "c": 1,
+      "k": 11,
+      "m": 68,
+      "q": 3,
+      "r": 16,
+      "s": 1
+    },
+    "month": {
+      "october": 97,
+      "september": 1
+    },
+    "num100": {
+      "004": 1,
+      "007": 8,
+      "037": 15,
+      "042": 15,
+      "047": 13,
+      "057": 5,
+      "067": 1,
+      "073": 42
+    },
+    "num1000": {
+      "0003": 1,
+      "0006": 5,
+      "0007": 3,
+      "0047": 1,
+      "0061": 2,
+      "0064": 3,
+      "0071": 1,
+      "0074": 4,
+      "0347": 1,
+      "0357": 1,
+      "0372": 4,
+      "0374": 1,
+      "0379": 1,
+      "0382": 1,
+      "0387": 3,
+      "0389": 1,
+      "0427": 1,
+      "0437": 1,
+      "0452": 1,
+      "0457": 4,
+      "0472": 4,
+      "0482": 2,
+      "0537": 1,
+      "0572": 1,
+      "0582": 1,
+      "0618": 4,
+      "0627": 1,
+      "0637": 1,
+      "0642": 27,
+      "0654": 1,
+      "0682": 1,
+      "0683": 1,
+      "0713": 1,
+      "0732": 1,
+      "0737": 1,
+      "0742": 8
+    },
+    "weekday": {
+      "thursday": 83,
+      "wednesday": 15
+    }
+  },
+  "max_tokens": 128,
+  "model": "gemini-3-5-flash",
+  "notes": "Pooled from collect (392 answers) + best self-verify (393 answers, JSD 0.069). Original 50-sample reference backed up to _50sample/.",
+  "probes": [
+    "num100",
+    "num1000",
+    "color",
+    "coin",
+    "letter",
+    "weekday",
+    "month",
+    "dice"
+  ],
+  "samples": 98,
+  "temperature": 1.0
+}

@@ -1,0 +1,12 @@
+# Normalize line endings: text files checked out with LF in the repo.
+* text=auto eol=lf
+
+# Explicit binary types (never normalize).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
