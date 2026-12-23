@@ -10,7 +10,7 @@ description: |
   the model", "check provider authenticity", "model drift", "compare
   aggregators", "audit provider catalog".
 version: 1.1.0
-license: MIT
+license: LicenseRef-MITNC-1.0
 ---
 
 # Skill: LLM Fingerprint Verify

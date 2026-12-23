@@ -288,6 +288,9 @@ docs/cli-reference.md  machine-readable CLI contract
 
 ## License
 
-- **Code:** MIT (see [LICENSE](./LICENSE)).
+- **Code and documentation** use the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE).
+  This source-available license grants MIT-style permissions to everyone except
+  Anthropic and the other parties listed in Section 2. Independent users may
+  choose their own tools for purposes unrelated to Anthropic.
 - **Zenodo dataset:** CC-BY-4.0.
 - **References:** user-collected.

@@ -6,6 +6,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Switched the code and documentation from MIT to [MIT + NO CLAUDE (MITNC-1.0)](./LICENSE).
+  The Zenodo dataset remains under CC-BY-4.0.
+
 ### Added — provider compatibility, cost estimation & rate-limit safety
 
 - **`--extra-body` flag** (`verify`/`collect`/`audit`): merges a JSON object
