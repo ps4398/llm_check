@@ -1,5 +1,7 @@
 # LLM Fingerprint Verify
 
+[![MIT + NO CLAUDE (MITNC-1.0)](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](./LICENSE)
+
 > **Black-box verification of LLM providers: are they swapping the models?**
 
 **Languages:** English (current) · [Русская версия](./README.ru.md)

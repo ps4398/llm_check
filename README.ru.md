@@ -1,5 +1,7 @@
 # LLM Fingerprint Verify
 
+[![MIT + NO CLAUDE (MITNC-1.0)](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](./LICENSE)
+
 > **Чёрный ящик: проверка провайдеров LLM — подменяют ли они модели?**
 
 **Языки:** [English version](./README.md) · Русская версия (текущая)
